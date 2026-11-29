@@ -1,0 +1,22 @@
+{
+  "name": "fnread-softbus",
+  "version": "0.1.0",
+  "description": "FnRead 软总线调度核心：设备注册、隐藏性能分、任务队列、长轮询领取与结果幂等（纯 Node，无外部依赖）",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/http-server.js"
+  },
+  "keywords": [
+    "softbus",
+    "scheduler",
+    "device",
+    "queue",
+    "legado",
+    "fnos"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
